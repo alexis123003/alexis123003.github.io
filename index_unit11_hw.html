@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<html>
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="unit11_hw.css">
+        <title>Unit 11 Homework</title>
+        <form action="http://webdevbasics.net/scripts/demo.php" method="post">      
+        <h1>Unit 11 Homework: <i>Music Survey</i></h1>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+
+
+        
+        
+        
+        <label for="user">User Name:</label><br>
+        <input type="text" id="user" name="user" maxlength="30"><br><br>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+     <fieldset>
+        <legend>Select your favorite type of music:</legend>
+        <input type="checkbox" id="Pop" name="music" value="pop">
+        <label for="Pop">Pop</label><br>
+        <input type="checkbox" id="Rock" name="music" value="rock">
+        <label for="Rock">Rock</label><br>
+        <input type="checkbox" id="Jazz" name="music" value="jazz">
+        <label for="Jazz">Jazz</label><br>
+        <input type="checkbox" id="Rap" name="music" value="rap">
+        <label for="Rap" >Rap</label><br>
+        <label for="other">other:</label><br>
+        <textarea id="other" name="other" rows="3" cols="60"></textarea><br><br>
+     </fieldset>
+     <fieldset>
+        <legend>Do you use Music CDs?</legend>
+        <select name="artist" id="artist">
+            <option value="yes" >Yes</option>
+            <option value="no">No</option>
+        </select>
+     </fieldset>
+     <fieldset>
+        <legend>How often do you listen to music?</legend>
+        <input type="radio" name="everyday" value="everyday" >Everyday</input><br>
+        <input type="radio" name="ofter" value="ofter">Often</input><br>
+        <input type="radio" name="once" value="once">Once a week</input><br>
+        <input type="radio" name="never" value="never">Never</input><br>
+        </fieldset>
+
+    <fieldset>
+        <legend>Select where you listen to music</legend>
+        <select name="location" id="location" size="3" >
+            <option value="home">Home</option>
+            <option value="car">Car</option>
+            <option value="anywhere">Anywhere</option>
+            <option value="other">Other</option>
+        </select>
+     </fieldset><br><br>
+        
+        <a href="index_unit11_hw_submited.html" class="cta-button">Submit</a>
+        <a href="index_unit11_hw.html" class="cta-button">Reset</a>
+        </form>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.cta-button {
+  display: inline-block;
+  padding: 18px 44px;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.2;
+  color: #9c264f;
+  background-color: #efa3a3;
+  background-image: linear-gradient(135deg, #efa3a3, #ffe5e5 50%, #efa3a3);
+  border: 0;
+  border-radius: 9999px;
+  text-align: center;
+  text-decoration: none;
+  white-space: pre;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cta-button:hover {
+  background-color: #d28f8f;
+  background-image: linear-gradient(135deg, #d28f8f, #e0caca 50%, #d28f8f);
+}
+
+.cta-button:focus-visible {
+  outline: 3px solid #efa3a3;
+  outline-offset: 3px;
+}
+ body {
+                background-color: rgb(128, 128, 128);
+                color: rgb(255, 255, 255);
+            }
